@@ -48,4 +48,5 @@ public class PlayerCollisionHandler : MonoBehaviour
         animator.SetTrigger(JumpString);
         jumpcoolDownTimer = 0f;
     }
+    
 }

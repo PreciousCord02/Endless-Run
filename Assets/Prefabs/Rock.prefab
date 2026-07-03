@@ -5001,7 +5001,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -6802746734574510413, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1866297967373366711, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
       propertyPath: m_Name
@@ -5059,8 +5059,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: -6802746734574510413, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 7486757654954161860, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
     m_AddedGameObjects:
@@ -5082,7 +5081,7 @@ PrefabInstance:
       addedObject: {fileID: 904860609022505532}
     - targetCorrespondingSourceObject: {fileID: 1866297967373366711, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7949710801130268363}
+      addedObject: {fileID: 6190937774782461810}
   m_SourcePrefab: {fileID: 100100000, guid: f54856ecbaaa49b4caa023afac9bacf7, type: 3}
 --- !u!4 &1408545938648272782 stripped
 Transform:
@@ -5188,9 +5187,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Rock
   shakeModifier: 10
   collisionParticleSystem: {fileID: 8042750730310358418}
-  boulderSmashAudio: {fileID: 0}
+  boulderSmashAudio: {fileID: 6190937774782461810}
   collisionCooldown: 1
---- !u!82 &7949710801130268363
+--- !u!82 &6190937774782461810
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5203,7 +5202,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b025affaac4800d46a478597f6621056, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.5
+  m_Volume: 1
   m_Pitch: 1
   Loop: 0
   Mute: 0
